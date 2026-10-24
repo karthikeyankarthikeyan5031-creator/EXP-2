@@ -48,16 +48,23 @@ Procedure for Load test:
 7.   The motor is switched off by using DPST switch 1 after bringing all the rheostats to initial position.
 
 Tabulation for Open Circuit Test
+<img width="876" height="856" alt="WhatsApp Image 2026-10-24 at 8 17 57 PM" src="https://github.com/user-attachments/assets/a31e7ce8-9816-4739-aea8-c66b629994b0" />
 
 Tabulation for Load Test:
+<img width="877" height="848" alt="WhatsApp Image 2026-10-24 at 8 17 56 PM" src="https://github.com/user-attachments/assets/6c59f009-09fe-4ef5-806a-b3cc107590f2" />
 
 Model graph:
+<img width="1066" height="492" alt="WhatsApp Image 2026-10-24 at 8 17 57 PM (2)" src="https://github.com/user-attachments/assets/4ea5b8a2-d86a-499a-b2bf-c1ae6c995fb0" />
+<img width="1140" height="336" alt="WhatsApp Image 2026-10-24 at 8 17 57 PM (1)" src="https://github.com/user-attachments/assets/eb49d6f1-9e82-4eb8-9475-b246de1feab4" />
+
 Calculation: 
 
 Open circuit characteristics
+<img width="1182" height="652" alt="WhatsApp Image 2026-10-24 at 8 17 58 PM (1)" src="https://github.com/user-attachments/assets/d52adf89-f465-418d-ae9d-944cd0f806bc" />
 
   
 Load Characteristics:
- 
+ <img width="1140" height="522" alt="WhatsApp Image 2026-10-24 at 8 17 58 PM" src="https://github.com/user-attachments/assets/2e497ca5-08be-40c5-8642-71630fffd6b7" />
+
 Result:
 The load test on separately excited generators and to obtain the characteristics was verified.
